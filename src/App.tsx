@@ -179,7 +179,7 @@ export function App() {
         <section className="hero" aria-label="Featured Collection">
           <div className="hero__media">
             <img
-              src="/images/hero-living.jpg"
+              src="./images/hero-living.jpg"
               alt="Sovereign architectural modular living room by Mars Atelier"
               className="hero__img"
             />
@@ -323,7 +323,7 @@ export function App() {
                 onClick={() => navigateToSection('catalog', 'Sofas')}
               >
                 <img
-                  src="/images/sofa-cognac.jpg"
+                  src="./images/sofa-cognac.jpg"
                   alt="Brera Saddle Leather modular living environment"
                   className="room-card__img"
                 />
@@ -344,7 +344,7 @@ export function App() {
                   onClick={() => navigateToSection('catalog', 'Beds')}
                 >
                   <img
-                    src="/images/bed-sanctuary.jpg"
+                    src="./images/bed-sanctuary.jpg"
                     alt="Navigli master bedroom sanctuary"
                     className="room-card__img"
                   />
@@ -364,7 +364,7 @@ export function App() {
                   onClick={() => navigateToSection('catalog', 'Dining')}
                 >
                   <img
-                    src="/images/dining-monolith.jpg"
+                    src="./images/dining-monolith.jpg"
                     alt="Tivoli travertine dining monolith"
                     className="room-card__img"
                   />
@@ -506,7 +506,7 @@ export function App() {
             <div className="materials-grid">
               <div className="materials-media">
                 <img
-                  src="/images/materials-atelier.jpg"
+                  src="./images/materials-atelier.jpg"
                   alt="Mars Atelier material library featuring Roman travertine, cognac aniline leather, wool bouclé, smoked oak, and antique bronze"
                 />
               </div>
@@ -585,7 +585,7 @@ export function App() {
 
             <div className="studio-feature-media">
               <img
-                src="/images/interior-lobby.jpg"
+                src="./images/interior-lobby.jpg"
                 alt="Commercial double-height travertine lobby atrium designed by Mars Interior Studio"
               />
               <div className="studio-feature-overlay">

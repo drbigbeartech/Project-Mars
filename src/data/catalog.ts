@@ -73,7 +73,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Lorenzo Bellini',
     origin: 'Meda, Lombardy',
     basePrice: 12400,
-    image: '/images/hero-living.jpg',
+    image: './images/hero-living.jpg',
     badge: 'Flagship 2026',
     leadTime: '8–10 Weeks',
     description:
@@ -100,7 +100,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Matteo Ferretti',
     origin: 'Santeramo in Colle, Apulia',
     basePrice: 14800,
-    image: '/images/sofa-cognac.jpg',
+    image: './images/sofa-cognac.jpg',
     badge: 'Atelier Leather',
     leadTime: '9–11 Weeks',
     description:
@@ -126,7 +126,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Chiara Moretti',
     origin: 'Matera, Italy',
     basePrice: 11200,
-    image: '/images/sofa-curved.jpg',
+    image: './images/sofa-curved.jpg',
     badge: 'New Edition',
     leadTime: '8 Weeks',
     description:
@@ -151,7 +151,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Studio Mars Milano',
     origin: 'Meda, Lombardy',
     basePrice: 9600,
-    image: '/images/bed-sanctuary.jpg',
+    image: './images/bed-sanctuary.jpg',
     badge: 'Signature Suite',
     leadTime: '7–9 Weeks',
     description:
@@ -178,7 +178,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Davide Conti',
     origin: 'Brianza, Italy',
     basePrice: 10900,
-    image: '/images/bed-penthouse.jpg',
+    image: './images/bed-penthouse.jpg',
     leadTime: '9 Weeks',
     description:
       'Tailored vertical stitching across rich espresso saddle leather meets a razor-clean smoked oak platform frame. Designed for moody penthouse suites with indirect architectural floor lighting.',
@@ -202,7 +202,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Elena Marchetti',
     origin: 'Carrara & Tivoli, Italy',
     basePrice: 16500,
-    image: '/images/dining-monolith.jpg',
+    image: './images/dining-monolith.jpg',
     badge: 'Limited Quarry',
     leadTime: '10–12 Weeks',
     description:
@@ -228,7 +228,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Lorenzo Bellini',
     origin: 'Meda, Lombardy',
     basePrice: 4200,
-    image: '/images/armchair-sculptural.jpg',
+    image: './images/armchair-sculptural.jpg',
     badge: 'Icon Piece',
     leadTime: '5–6 Weeks',
     description:
@@ -254,7 +254,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Studio Mars Milano',
     origin: 'Vicenza, Italy',
     basePrice: 5400,
-    image: '/images/coffee-table.jpg',
+    image: './images/coffee-table.jpg',
     leadTime: '6 Weeks',
     description:
       'Architectural geometry meets tonal contrast. Low-lying porous travertine blocks interlock beneath beveled bronze-tinted smoked glass planes, creating layered reflections throughout the day.',
@@ -278,7 +278,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Chiara Moretti',
     origin: 'Volterra, Tuscany',
     basePrice: 3150,
-    image: '/images/lighting-alabaster.jpg',
+    image: './images/lighting-alabaster.jpg',
     badge: 'Artisan Lighting',
     leadTime: '4–5 Weeks',
     description:
@@ -303,7 +303,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     designer: 'Matteo Ferretti',
     origin: 'Meda, Lombardy',
     basePrice: 11800,
-    image: '/images/office-executive.jpg',
+    image: './images/office-executive.jpg',
     badge: 'Contract Division',
     leadTime: '8–10 Weeks',
     description:
@@ -381,7 +381,7 @@ export const STUDIO_SCOPES: StudioScope[] = [
     headline: 'Whole-home interior architecture from shell to styling.',
     summary:
       'Our architects choreograph spatial flow, custom millwork, lighting scenes, stone cladding, and curated Italian furnishings into a cohesive private sanctuary.',
-    image: '/images/hero-living.jpg',
+    image: './images/hero-living.jpg',
     timeline: '14–24 Weeks',
     investment: 'From $45,000',
     deliverables: [
@@ -397,7 +397,7 @@ export const STUDIO_SCOPES: StudioScope[] = [
     headline: 'Monumental lobbies, atriums & multi-unit developments.',
     summary:
       'Partnering with developers and architectural firms to design signature reception lobbies, amenity lounges, penthouses, and complete model residences.',
-    image: '/images/interior-lobby.jpg',
+    image: './images/interior-lobby.jpg',
     timeline: '20–36 Weeks',
     investment: 'From $120,000',
     deliverables: [
@@ -413,7 +413,7 @@ export const STUDIO_SCOPES: StudioScope[] = [
     headline: 'Quietly commanding headquarters & boardroom suites.',
     summary:
       'We replace sterile corporate interiors with Milanese hospitality warmth — acoustic smoked-oak paneling, travertine conference monoliths, and ergonomic saddle-leather seating.',
-    image: '/images/office-executive.jpg',
+    image: './images/office-executive.jpg',
     timeline: '10–18 Weeks',
     investment: 'From $35,000',
     deliverables: [
@@ -429,7 +429,7 @@ export const STUDIO_SCOPES: StudioScope[] = [
     headline: 'Unforgettable master suites, villas & boutique hotels.',
     summary:
       'Sensory lighting, custom upholstered platform beds, stone spa vanities, and curated art direction crafted to elevate guest permanence and brand value.',
-    image: '/images/bed-penthouse.jpg',
+    image: './images/bed-penthouse.jpg',
     timeline: '16–28 Weeks',
     investment: 'From $75,000',
     deliverables: [
@@ -541,13 +541,13 @@ function normalizeRow(row: Record<string, unknown>, idx: number): Product {
     'Sofas') as Exclude<Category, 'All'>;
 
   const fallbackImages: Record<Exclude<Category, 'All'>, string> = {
-    Sofas: '/images/sofa-cognac.jpg',
-    Beds: '/images/bed-sanctuary.jpg',
-    Dining: '/images/dining-monolith.jpg',
-    Seating: '/images/armchair-sculptural.jpg',
-    Tables: '/images/coffee-table.jpg',
-    Lighting: '/images/lighting-alabaster.jpg',
-    Office: '/images/office-executive.jpg',
+    Sofas: './images/sofa-cognac.jpg',
+    Beds: './images/bed-sanctuary.jpg',
+    Dining: './images/dining-monolith.jpg',
+    Seating: './images/armchair-sculptural.jpg',
+    Tables: './images/coffee-table.jpg',
+    Lighting: './images/lighting-alabaster.jpg',
+    Office: './images/office-executive.jpg',
   };
 
   return {
