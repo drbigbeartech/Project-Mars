@@ -35,7 +35,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             src={product.image}
             alt={`${product.name} — ${product.subtitle}`}
             className="product-card__img"
-            loading="lazy"
           />
         </button>
 

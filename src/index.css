@@ -1362,7 +1362,7 @@ a {
 /* ==========================================================================
    NATIVE <DIALOG> MODALS & DRAWERS (MODERN WEB GUIDANCE)
    ========================================================================== */
-dialog:modal {
+:where(dialog:modal) {
   overscroll-behavior: contain;
   border: none;
   padding: 0;
@@ -1379,7 +1379,7 @@ dialog::backdrop {
   -webkit-backdrop-filter: blur(6px);
 }
 
-.modal-dialog {
+dialog.modal-dialog {
   width: min(1040px, 94vw);
   max-height: 92vh;
   margin: auto;
@@ -1388,11 +1388,11 @@ dialog::backdrop {
   overflow: auto;
 }
 
-.modal-dialog--narrow {
+dialog.modal-dialog--narrow {
   width: min(640px, 94vw);
 }
 
-.modal-dialog--dark {
+dialog.modal-dialog--dark {
   background-color: var(--surface-espresso-dark);
   color: var(--ink-light);
   border: 1px solid var(--border-dark-strong);
@@ -1534,7 +1534,7 @@ dialog::backdrop {
 }
 
 /* Right-Side Drawer Dialog */
-.drawer-dialog {
+dialog.drawer-dialog {
   margin: 0 0 0 auto;
   height: 100dvh;
   max-height: 100dvh;
@@ -1545,7 +1545,7 @@ dialog::backdrop {
   flex-direction: column;
 }
 
-.drawer-dialog:not([open]) {
+dialog.drawer-dialog:not([open]) {
   display: none;
 }
 

@@ -508,7 +508,6 @@ export function App() {
                 <img
                   src="/images/materials-atelier.jpg"
                   alt="Mars Atelier material library featuring Roman travertine, cognac aniline leather, wool bouclé, smoked oak, and antique bronze"
-                  loading="lazy"
                 />
               </div>
 
@@ -588,7 +587,6 @@ export function App() {
               <img
                 src="/images/interior-lobby.jpg"
                 alt="Commercial double-height travertine lobby atrium designed by Mars Interior Studio"
-                loading="lazy"
               />
               <div className="studio-feature-overlay">
                 <div>
